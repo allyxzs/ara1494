@@ -1,0 +1,95 @@
+{
+  "reference_date": "2026-12-18",
+  "missions": [
+    {
+      "name": "Harbor Station Module",
+      "target": "Low Earth orbit",
+      "agency": "Harbor Program",
+      "status": "ready",
+      "launch": "2027-01-20",
+      "confidence": 92,
+      "note": "Flight unit accepted; waiting only on the launch slot."
+    },
+    {
+      "name": "Aurora Relay",
+      "target": "Lunar south pole",
+      "agency": "Aurora Program",
+      "status": "testing",
+      "launch": "2027-03-15",
+      "confidence": 78,
+      "note": "Thermal-vacuum test slipped two weeks; retest is booked."
+    },
+    {
+      "name": "Polar Beacon",
+      "target": "Lunar north pole",
+      "agency": "Aurora Program",
+      "status": "ready",
+      "launch": "2027-05-06",
+      "confidence": 88,
+      "note": "Beacon and lander mated; final software load pending."
+    },
+    {
+      "name": "Verdant Greenhouse Demo",
+      "target": "Low Earth orbit",
+      "agency": "Verdant Lab",
+      "status": "funded",
+      "launch": "2027-08-12",
+      "confidence": 83,
+      "note": "Funding confirmed; hardware orders placed."
+    },
+    {
+      "name": "Ember Probe",
+      "target": "Mars",
+      "agency": "Ember Team",
+      "status": "building",
+      "launch": "2028-11-02",
+      "confidence": 64,
+      "note": "Heat shield cast; avionics integration is the long pole."
+    },
+    {
+      "name": "Dust Runner Rover",
+      "target": "Mars",
+      "agency": "Ember Team",
+      "status": "building",
+      "launch": "2028-11-20",
+      "confidence": 55,
+      "note": "Wheel actuators passed; sample tubes still in redesign."
+    },
+    {
+      "name": "Northlight Telescope",
+      "target": "Sun-Earth L2",
+      "agency": "Northlight Consortium",
+      "status": "funded",
+      "launch": "2029-09-01",
+      "confidence": 71,
+      "note": "Mirror segments polished; sunshield review next quarter."
+    },
+    {
+      "name": "Quiet Comet Rendezvous",
+      "target": "Comet",
+      "agency": "Quiet Team",
+      "status": "concept",
+      "launch": "2030-04-18",
+      "confidence": 44,
+      "note": ""
+    },
+    {
+      "name": "Tidewater Orbiter",
+      "target": "Europa",
+      "agency": "Tidewater Group",
+      "status": "concept",
+      "launch": "2031-06-10",
+      "confidence": 38,
+      "note": "Concept study only; radiation shielding is unsolved."
+    },
+    {
+      "name": "Solstice Sail",
+      "target": "Solar orbit",
+      "agency": "Solstice Project",
+      "status": "testing",
+      "launch": "2026-11-30",
+      "confidence": 47,
+      "note": "Sail deployment snagged in test; date already passed, needs a new slot."
+    }
+  ]
+}
